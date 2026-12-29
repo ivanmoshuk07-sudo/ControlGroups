@@ -1,0 +1,9 @@
+{
+  // ControlGroups — control groups on the number keys, as in strategy games.
+  "id": "ControlGroups",
+  "apiVersion": 9,
+  "version": "0.1.0-test1",
+  "gameVersion": ">=0.58.0 <0.59.0",
+  "assemblies": ["ControlGroups.dll"],
+  "entry": "ControlGroups.ControlGroupsMod",
+}
