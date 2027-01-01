@@ -8,12 +8,12 @@
     <AssemblyName>ControlGroups</AssemblyName>
     <RootNamespace>ControlGroups</RootNamespace>
     <MeitouPublicized>true</MeitouPublicized>
-    <Version>0.1.0-test3</Version>
-    <InformationalVersion>0.1.0-test3</InformationalVersion>
+    <Version>0.1.0-test4</Version>
+    <InformationalVersion>0.1.0-test4</InformationalVersion>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Meitou.References" Version="0.61.0" />
+    <PackageReference Include="Meitou.References" Version="0.62.0" />
     <InternalsVisibleTo Include="Meitou.Tests" />
   </ItemGroup>
 </Project>

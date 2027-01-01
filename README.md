@@ -1,6 +1,6 @@
-# ControlGroups for Meitou — 0.1.0-test3
+# ControlGroups for Meitou — 0.1.0-test4
 
-Control groups on the number keys, as in strategy games. A C# code mod for the [Meitou](https://github.com/VlcekM/MeitouClient) client of Kenshi, 0.61.x (it does not run on the original Kenshi or RE_Kenshi).
+Control groups on the number keys, as in strategy games. A C# code mod for the [Meitou](https://github.com/VlcekM/MeitouClient) client of Kenshi, 0.62.x (it does not run on the original Kenshi or RE_Kenshi).
 
 | Keys | Action |
 |---|---|
