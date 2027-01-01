@@ -2,8 +2,8 @@
   // ControlGroups — control groups on the number keys, as in strategy games.
   "id": "ControlGroups",
   "apiVersion": 9,
-  "version": "0.1.0-test2",
-  "gameVersion": ">=0.60.0 <0.61.0",
+  "version": "0.1.0-test3",
+  "gameVersion": ">=0.61.0 <0.62.0",
   "assemblies": ["ControlGroups.dll"],
   "entry": "ControlGroups.ControlGroupsMod",
 }
